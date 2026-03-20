@@ -1,0 +1,7 @@
+(function() {
+  window._POSTHOG_REMOTE_CONFIG = window._POSTHOG_REMOTE_CONFIG || {};
+  window._POSTHOG_REMOTE_CONFIG['phc_USesA3LHTQe1A1ozLZFQEQhTmazV9S4sOZQ561IZsHX'] = {
+    config: {"analytics": {"endpoint": "/i/v0/e/"}, "autocaptureExceptions": true, "autocapture_opt_out": true, "captureDeadClicks": true, "capturePerformance": {"network_timing": true, "web_vitals": true, "web_vitals_allowed_metrics": null}, "conversations": false, "defaultIdentifiedOnly": true, "elementsChainAsString": true, "errorTracking": {"autocaptureExceptions": true, "suppressionRules": []}, "hasFeatureFlags": true, "heatmaps": true, "logs": {"captureConsoleLogs": false}, "productTours": false, "sessionRecording": false, "supportedCompression": ["gzip", "gzip-js"], "surveys": false, "token": "phc_USesA3LHTQe1A1ozLZFQEQhTmazV9S4sOZQ561IZsHX"},
+    siteApps: []
+  }
+})();
